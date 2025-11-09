@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Criminal Procedure Master Quiz (Parts 1–4, Full)</title>
+<style>
+  :root{
+    --bg:#0f1115;
+    --card:#171a21;
+    --muted:#9aa4b2;
+    --text:#e6e9ee;
+    --accent:#7aa2ff;
+    --ok:#1db954;
+    --bad:#ff5d5d;
+    --chip:#202432;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans"; line-height:1.6;}
+  header{position:sticky;top:0;z-index:10;background:linear-gradient(180deg, rgba(15,17,21,.95), rgba(15,17,21,.75));
+    backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid #222531;}
+  .wrap{max-width:1000px;margin:0 auto;padding:16px}
+  h1{font-size:clamp(20px,3vw,28px);margin:8px 0 12px}
+  .sub{color:var(--muted);font-size:14px}
+  .parts{display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 8px;}
+  .parts button{padding:10px 14px;border-radius:12px;border:1px solid #2a2f40;background:var(--chip); color:var(--text);
+    cursor:pointer;transition:all .2s ease; font-weight:600;}
+  .parts button.active{background:var(--accent); border-color:transparent; color:#0b1020;}
+  main{max-width:1000px;margin:0 auto;padding:16px}
+  .card{background:var(--card);border:1px solid #23283a;border-radius:16px;padding:18px; margin:14px 0; box-shadow:0 8px 24px rgba(0,0,0,.24);}
+  .qtitle{font-weight:700;margin-bottom:8px}
+  .choices{display:grid; gap:8px; margin:10px 0 6px}
+  .choice{border:1px solid #2a2f40;background:#121520; border-radius:12px;padding:10px 12px;cursor:pointer;}
+  .choice.correct{border-color:rgba(29,185,84,.7)}
+  .choice.wrong{border-color:rgba(255,93,93,.7)}
+  .result{font-size:14px;margin-top:8px;display:none}
+  .result.ok{color:var(--ok)}
+  .result.bad{color:var(--bad)}
+  .explain{font-size:13px;color:var(--muted);margin-top:6px;display:none}
+  .footer-note{color:var(--muted);font-size:13px;margin-top:8px}
+  .part-title{font-size:18px;margin:8px 0 0;color:var(--accent)}
+  .hidden{display:none}
+  .hr{height:1px;background:#23283a;margin:20px 0}
+  .controls{display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px}
+  .controls button{padding:8px 12px;border-radius:10px;border:1px solid #2a2f40;background:#131724;color:var(--text);cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Criminal Procedure Master Quiz</h1>
+    <div class="sub">Pick a part below. Click answers to check. Wrong choices show explanations; use the controls at the bottom to reveal or clear all.</div>
+    <div class="parts">
+      <button class="active" data-target="part1">Part 1 • Rules 103–205</button>
+      <button data-target="part2">Part 2 • Rules 208–421</button>
+      <button data-target="part3">Part 3 • Rules 430–540</button>
+      <button data-target="part4">Part 4 • Rules 600–1003</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===================== PART 1 ===================== -->
+  <section id="part1">
+    <div class="card"><div class="part-title">Part 1 • Rules 103–205</div>
+    <div class="footer-note">Definitions, Venue, Bench Warrants, Purpose of Warrant, Four Corners, and Search Warrant Contents.</div></div>
+
+    <!-- Q1 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">1) What is a “Capital Case or Crime”?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q1">A. A case that may result in a fine over $10,000</label>
+        <label class="choice"><input type="radio" name="q1">B. A crime involving property damage only</label>
+        <label class="choice"><input type="radio" name="q1">C. A case that may result in the death penalty ☠</label>
+        <label class="choice"><input type="radio" name="q1">D. A misdemeanor case</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Monetary fines do not define a capital case.</div>
+      <div class="explain" data-a="B">Property damage isn’t the defining feature.</div>
+      <div class="explain" data-a="C">Correct: “Capital” = capital punishment (death penalty).</div>
+      <div class="explain" data-a="D">Misdemeanors are not capital cases.</div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">2) What does “Collateral” mean under Rule 103?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q2">A. Evidence collected at a crime scene</label>
+        <label class="choice"><input type="radio" name="q2">B. Cash or cash equivalent deposited in summary cases 💵</label>
+        <label class="choice"><input type="radio" name="q2">C. A written statement by a witness</label>
+        <label class="choice"><input type="radio" name="q2">D. A judge’s ruling on bail</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Evidence is separate from collateral.</div>
+      <div class="explain" data-a="B">Correct: cash or equivalent deposited in summary cases.</div>
+      <div class="explain" data-a="C">Not testimony-related.</div>
+      <div class="explain" data-a="D">Bail decisions are distinct from collateral.</div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">3) Under Rule 103, what is a “Court”?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q3">A. A place where informal hearings happen</label>
+        <label class="choice"><input type="radio" name="q3">B. A court of record 🏛</label>
+        <label class="choice"><input type="radio" name="q3">C. A civil arbitration venue</label>
+        <label class="choice"><input type="radio" name="q3">D. A private mediation center</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">“Court of record” is required.</div>
+      <div class="explain" data-a="B">Correct: court = court of record.</div>
+      <div class="explain" data-a="C">Arbitration venues are not courts of record.</div>
+      <div class="explain" data-a="D">Mediation centers are not courts.</div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">4) What does “Court Case” involve?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q4">A. Summary offenses only</label>
+        <label class="choice"><input type="radio" name="q4">B. Traffic citations</label>
+        <label class="choice"><input type="radio" name="q4">C. Misdemeanor, felony, or murder 1–3 ⚖</label>
+        <label class="choice"><input type="radio" name="q4">D. Civil suits</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Summary-only matters are not “court cases.”</div>
+      <div class="explain" data-a="B">Traffic citations are summary matters.</div>
+      <div class="explain" data-a="C">Correct: court cases include M/F/Murder 1–3.</div>
+      <div class="explain" data-a="D">Civil suits are not criminal court cases.</div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">5) What is an “Indictment”?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q5">A. A sentencing order</label>
+        <label class="choice"><input type="radio" name="q5">B. The instrument holding the defendant for court after a grand jury votes to indict 📜</label>
+        <label class="choice"><input type="radio" name="q5">C. An arrest warrant</label>
+        <label class="choice"><input type="radio" name="q5">D. A search warrant</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Sentencing comes later, not indictment.</div>
+      <div class="explain" data-a="B">Correct: grand jury says YES → indictment issued.</div>
+      <div class="explain" data-a="C">Different document (arrest warrant).</div>
+      <div class="explain" data-a="D">Different document (search warrant).</div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">6) What is a Preliminary Arraignment?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q6">A. The proceeding following an arrest conducted before an issuing authority pursuant to Rule 540 or Rule 1003(D)</label>
+        <label class="choice"><input type="radio" name="q6">B. The sentencing phase</label>
+        <label class="choice"><input type="radio" name="q6">C. The trial</label>
+        <label class="choice"><input type="radio" name="q6">D. The appeal</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: first step after arrest; issuing authority per rules.</div>
+      <div class="explain" data-a="B">Sentencing is much later.</div>
+      <div class="explain" data-a="C">Trial is later.</div>
+      <div class="explain" data-a="D">Appeal is post-trial.</div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">7) Who qualifies as a “Police Officer” under Rule 103?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q7">A. Any person wearing a uniform</label>
+        <label class="choice"><input type="radio" name="q7">B. Any person who is by law given the power to arrest when acting within the scope of the person’s employment</label>
+        <label class="choice"><input type="radio" name="q7">C. Only state troopers</label>
+        <label class="choice"><input type="radio" name="q7">D. Any citizen who calls 911</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Uniform alone is not enough.</div>
+      <div class="explain" data-a="B">Correct: legal arrest authority + on-duty scope.</div>
+      <div class="explain" data-a="C">Not limited to troopers.</div>
+      <div class="explain" data-a="D">Civilians lack arrest authority.</div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">8) Rule 109: When must a petition for discharge (defect in form/content/procedure) be filed?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q8">A. Anytime during the trial</label>
+        <label class="choice"><input type="radio" name="q8">B. Before the conclusion of the summary trial or before the conclusion of the preliminary hearing in a court case</label>
+        <label class="choice"><input type="radio" name="q8">C. After sentencing</label>
+        <label class="choice"><input type="radio" name="q8">D. Only after conviction</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Too late—must be filed early.</div>
+      <div class="explain" data-a="B">Correct: file it early or lose it.</div>
+      <div class="explain" data-a="C">Way too late.</div>
+      <div class="explain" data-a="D">Not required/allowed after conviction.</div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">9) Rule 109 requires what for the petition to be valid?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q9">A. That the defect was trivial</label>
+        <label class="choice"><input type="radio" name="q9">B. That the defect was prejudicial to the rights of the defendant</label>
+        <label class="choice"><input type="radio" name="q9">C. That the complaint was handwritten</label>
+        <label class="choice"><input type="radio" name="q9">D. That the judge was biased</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Trivial defects don’t suffice.</div>
+      <div class="explain" data-a="B">Correct: must be prejudicial to defendant’s rights.</div>
+      <div class="explain" data-a="C">Handwriting is irrelevant.</div>
+      <div class="explain" data-a="D">Bias is separate from this petition.</div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">10) Venue refers to…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q10">A. The type of case</label>
+        <label class="choice"><input type="radio" name="q10">B. The issuing authority for the magisterial district in which the offense is alleged to have occurred</label>
+        <label class="choice"><input type="radio" name="q10">C. The judge assigned</label>
+        <label class="choice"><input type="radio" name="q10">D. The trial time</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">That’s jurisdiction (type of case).</div>
+      <div class="explain" data-a="B">Correct: venue = place where it happened.</div>
+      <div class="explain" data-a="C">Judge assignment isn’t venue.</div>
+      <div class="explain" data-a="D">Scheduling isn’t venue.</div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">11) Difference between Venue and Jurisdiction?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q11">A. They mean the same thing</label>
+        <label class="choice"><input type="radio" name="q11">B. Venue = place 📍; Jurisdiction = type of case 🧩</label>
+        <label class="choice"><input type="radio" name="q11">C. Venue = judge’s role; Jurisdiction = courtroom size</label>
+        <label class="choice"><input type="radio" name="q11">D. Venue = defendant’s city; Jurisdiction = prosecutor’s region</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">They differ.</div>
+      <div class="explain" data-a="B">Correct distinction.</div>
+      <div class="explain" data-a="C">Not definitions.</div>
+      <div class="explain" data-a="D">Not definitions.</div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">12) Venue is significant because it determines where…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q12">A. Complaint/citation is filed; arrest warrant obtained; search warrant applied; preliminary arraignment & hearing occur</label>
+        <label class="choice"><input type="radio" name="q12">B. Guilt or innocence is decided</label>
+        <label class="choice"><input type="radio" name="q12">C. Sentencing guidelines are set</label>
+        <label class="choice"><input type="radio" name="q12">D. Which laws apply</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: venue controls the locations of these steps.</div>
+      <div class="explain" data-a="B">That’s the trial’s function.</div>
+      <div class="explain" data-a="C">Not what venue does.</div>
+      <div class="explain" data-a="D">Venue is about place, not law selection.</div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">13) Judicial Districts are usually based on…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q13">A. Zip codes</label>
+        <label class="choice"><input type="radio" name="q13">B. County boundaries</label>
+        <label class="choice"><input type="radio" name="q13">C. Police precincts</label>
+        <label class="choice"><input type="radio" name="q13">D. Legislative districts</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: county-based.</div>
+      <div class="explain" data-a="A">Not zip-based.</div>
+      <div class="explain" data-a="C">Not precinct-based.</div>
+      <div class="explain" data-a="D">Not legislative-based.</div>
+    </div>
+
+    <!-- Q14 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">14) Philadelphia City and County is which Judicial District?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q14">A. 5th</label>
+        <label class="choice"><input type="radio" name="q14">B. 3rd</label>
+        <label class="choice"><input type="radio" name="q14">C. 1st</label>
+        <label class="choice"><input type="radio" name="q14">D. 7th</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: Philadelphia = 1st Judicial District.</div>
+      <div class="explain" data-a="A">Incorrect district number.</div>
+      <div class="explain" data-a="B">Incorrect district number.</div>
+      <div class="explain" data-a="D">Incorrect district number.</div>
+    </div>
+
+    <!-- Q15 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">15) How many exceptions exist to single-county Judicial Districts?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q15">A. 2</label>
+        <label class="choice"><input type="radio" name="q15">B. 3</label>
+        <label class="choice"><input type="radio" name="q15">C. 5</label>
+        <label class="choice"><input type="radio" name="q15">D. 10</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: five exceptions.</div>
+      <div class="explain" data-a="A">Too few.</div>
+      <div class="explain" data-a="B">Too few.</div>
+      <div class="explain" data-a="D">Too many.</div>
+    </div>
+
+    <!-- Q16 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">16) Which Judicial District numbers cover two counties?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q16">A. 12, 15, 25, 35, 45, 55</label>
+        <label class="choice"><input type="radio" name="q16">B. 17, 26, 37, 39, 41, 44, 59</label>
+        <label class="choice"><input type="radio" name="q16">C. 11, 21, 31, 41</label>
+        <label class="choice"><input type="radio" name="q16">D. 10, 20, 30</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “Double Time Lines.”</div>
+      <div class="explain" data-a="A">Incorrect list.</div>
+      <div class="explain" data-a="C">Incorrect list.</div>
+      <div class="explain" data-a="D">Incorrect list.</div>
+    </div>
+
+    <!-- Q17 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">17) In Philadelphia, the venue is defined as…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q17">A. The court type</label>
+        <label class="choice"><input type="radio" name="q17">B. The city’s geographical boundaries</label>
+        <label class="choice"><input type="radio" name="q17">C. The mayor’s jurisdiction</label>
+        <label class="choice"><input type="radio" name="q17">D. The police district</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: venue = city boundaries.</div>
+      <div class="explain" data-a="A">That’s jurisdiction type.</div>
+      <div class="explain" data-a="C">Not relevant.</div>
+      <div class="explain" data-a="D">Not the definition.</div>
+    </div>
+
+    <!-- Q18 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">18) What courts have jurisdiction for criminal matters in Philadelphia?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q18">A. Family and Civil Court</label>
+        <label class="choice"><input type="radio" name="q18">B. Supreme Court only</label>
+        <label class="choice"><input type="radio" name="q18">C. Municipal Court and Common Pleas Court</label>
+        <label class="choice"><input type="radio" name="q18">D. Federal Court</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: 1st Judicial District criminal jurisdiction.</div>
+      <div class="explain" data-a="A">Incorrect courts.</div>
+      <div class="explain" data-a="B">Too narrow.</div>
+      <div class="explain" data-a="D">Different system.</div>
+    </div>
+
+    <!-- Q19 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">19) Rule 150: How long can an arrestee be held without a bench warrant hearing?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q19">A. 24 hours</label>
+        <label class="choice"><input type="radio" name="q19">B. 48 hours</label>
+        <label class="choice"><input type="radio" name="q19">C. 72 hours</label>
+        <label class="choice"><input type="radio" name="q19">D. 5 business days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: 72-hour limit.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q20 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">20) If the 72-hour limit expires on a non-business day, when is the hearing held?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q20">A. Before or by the close of the next business day</label>
+        <label class="choice"><input type="radio" name="q20">B. Within 7 days</label>
+        <label class="choice"><input type="radio" name="q20">C. After the warrant expires</label>
+        <label class="choice"><input type="radio" name="q20">D. Never</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: next business day rule.</div>
+      <div class="explain" data-a="B">Too long.</div>
+      <div class="explain" data-a="C">Should not allow expiration without hearing.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q21 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">21) Rule 201: A warrant allows search and seizure of…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q21">A. Only evidence</label>
+        <label class="choice"><input type="radio" name="q21">B. Only stolen items</label>
+        <label class="choice"><input type="radio" name="q21">C. Contraband, criminally possessed property, property used to commit a crime, or evidence</label>
+        <label class="choice"><input type="radio" name="q21">D. People only</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: “3 P’s – Possession, Purpose, Proof.”</div>
+      <div class="explain" data-a="A">Incomplete.</div>
+      <div class="explain" data-a="B">Too narrow.</div>
+      <div class="explain" data-a="D">Not the rule’s scope.</div>
+    </div>
+
+    <!-- Q22 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">22) Four Corners Rule requires probable cause to be…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q22">A. Presented orally by officers</label>
+        <label class="choice"><input type="radio" name="q22">B. Based solely on facts contained in the written application</label>
+        <label class="choice"><input type="radio" name="q22">C. Provided verbally to the judge</label>
+        <label class="choice"><input type="radio" name="q22">D. Established in civil cases</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: stay inside the paper — no oral PC.</div>
+      <div class="explain" data-a="A">Oral presentation not allowed.</div>
+      <div class="explain" data-a="C">Verbal PC not permitted.</div>
+      <div class="explain" data-a="D">This is a criminal rule concept.</div>
+    </div>
+
+    <!-- Q23 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">23) If an application relies on oral information, then…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q23">A. It’s valid</label>
+        <label class="choice"><input type="radio" name="q23">B. It’s ignored</label>
+        <label class="choice"><input type="radio" name="q23">C. It’s invalid and the evidence will be suppressed</label>
+        <label class="choice"><input type="radio" name="q23">D. It’s amended later</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: oral PC → invalid; suppression applies.</div>
+      <div class="explain" data-a="A">Incorrect.</div>
+      <div class="explain" data-a="B">Not the rule.</div>
+      <div class="explain" data-a="D">Not permitted fix here.</div>
+    </div>
+
+    <!-- Q24 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">24) Rule 205: Within how many days must a warrant be executed?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q24">A. 1 day</label>
+        <label class="choice"><input type="radio" name="q24">B. 2 days</label>
+        <label class="choice"><input type="radio" name="q24">C. 3 days</label>
+        <label class="choice"><input type="radio" name="q24">D. 7 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: execute within 2 days of issuance.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="C">Too long.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q25 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">25) Nighttime search (10 p.m.–6 a.m.) may be conducted…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q25">A. Always</label>
+        <label class="choice"><input type="radio" name="q25">B. Only if additional reasonable cause exists</label>
+        <label class="choice"><input type="radio" name="q25">C. Never</label>
+        <label class="choice"><input type="radio" name="q25">D. Only with federal approval</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: extra justification needed for night service.</div>
+      <div class="explain" data-a="A">Not always allowed.</div>
+      <div class="explain" data-a="C">Night service can be allowed with cause.</div>
+      <div class="explain" data-a="D">No federal approval required.</div>
+    </div>
+  </section>
+
+  <!-- ===================== PART 2 ===================== -->
+  <section id="part2" class="hidden">
+    <div class="card"><div class="part-title">Part 2 • Rules 208–421</div>
+    <div class="footer-note">Copy of Warrant, Return with Inventory, Summary Case Initiation, Citation Procedures, Summons, and Summary Complaints.</div></div>
+
+    <!-- Q26 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">26) Rule 208: After a search, officers must…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q26">A. Leave without documentation</label>
+        <label class="choice"><input type="radio" name="q26">B. Leave a copy of the warrant and affidavit(s) on the premises</label>
+        <label class="choice"><input type="radio" name="q26">C. Wait for the suspect to request documentation</label>
+        <label class="choice"><input type="radio" name="q26">D. Only provide paperwork if items were seized</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: copy must be left regardless of search results.</div>
+      <div class="explain" data-a="A">Procedure requires documentation left.</div>
+      <div class="explain" data-a="C">It’s automatic, not on request.</div>
+      <div class="explain" data-a="D">Still required even with no seizure.</div>
+    </div>
+
+    <!-- Q27 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">27) Rule 208 also requires officers to provide…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q27">A. A receipt for seized property</label>
+        <label class="choice"><input type="radio" name="q27">B. Verbal notice only</label>
+        <label class="choice"><input type="radio" name="q27">C. A phone call</label>
+        <label class="choice"><input type="radio" name="q27">D. A court transcript</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: receipt is required for seized items.</div>
+      <div class="explain" data-a="B">Verbal notice is insufficient.</div>
+      <div class="explain" data-a="C">Not required.</div>
+      <div class="explain" data-a="D">Not relevant here.</div>
+    </div>
+
+    <!-- Q28 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">28) When may officers NOT leave a copy of the warrant?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q28">A. If the property owner refuses it</label>
+        <label class="choice"><input type="radio" name="q28">B. If the affidavit has been ordered sealed under Rule 211</label>
+        <label class="choice"><input type="radio" name="q28">C. If the search was successful</label>
+        <label class="choice"><input type="radio" name="q28">D. If evidence was found</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: Rule 211 exception (sealed affidavit).</div>
+      <div class="explain" data-a="A">Owner refusal does not control.</div>
+      <div class="explain" data-a="C">Success/unsuccessful is irrelevant.</div>
+      <div class="explain" data-a="D">Finding evidence is irrelevant to the copy requirement.</div>
+    </div>
+
+    <!-- Q29 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">29) Rule 209: What must be returned after a search?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q29">A. The officer’s ID</label>
+        <label class="choice"><input type="radio" name="q29">B. The search warrant and an inventory of seized items</label>
+        <label class="choice"><input type="radio" name="q29">C. The property itself</label>
+        <label class="choice"><input type="radio" name="q29">D. The officer’s report</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “Search → Seize → Return & Record.”</div>
+      <div class="explain" data-a="A">Not required.</div>
+      <div class="explain" data-a="C">Property is not returned here.</div>
+      <div class="explain" data-a="D">Report is different from required return docs.</div>
+    </div>
+
+    <!-- Q30 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">30) What happens if a warrant is not executed?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q30">A. It remains valid</label>
+        <label class="choice"><input type="radio" name="q30">B. It must be returned once the execution period has expired</label>
+        <label class="choice"><input type="radio" name="q30">C. It is automatically reissued</label>
+        <label class="choice"><input type="radio" name="q30">D. It is void only after 90 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: unexecuted warrants must be returned after expiration.</div>
+      <div class="explain" data-a="A">Incorrect.</div>
+      <div class="explain" data-a="C">Not automatic.</div>
+      <div class="explain" data-a="D">No 90-day rule here.</div>
+    </div>
+
+    <!-- Q31 -->
+    <div class="card" data-answer="D">
+      <div class="qtitle">31) Rule 400: Which is NOT a way to institute summary proceedings?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q31">A. Issuing a citation to the defendant</label>
+        <label class="choice"><input type="radio" name="q31">B. Filing a citation</label>
+        <label class="choice"><input type="radio" name="q31">C. Filing a complaint</label>
+        <label class="choice"><input type="radio" name="q31">D. Serving a subpoena</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="D">Correct: subpoenas don’t institute proceedings.</div>
+      <div class="explain" data-a="A">This is allowed.</div>
+      <div class="explain" data-a="B">This is allowed.</div>
+      <div class="explain" data-a="C">This is allowed.</div>
+    </div>
+
+    <!-- Q32 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">32) What are the four ways to institute summary proceedings?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q32">A. Issuing a citation; filing a citation; filing a complaint; arrest without a warrant when authorized by law</label>
+        <label class="choice"><input type="radio" name="q32">B. Complaint filed; indictment issued; trial ordered; sentence imposed</label>
+        <label class="choice"><input type="radio" name="q32">C. Police report; warrant; trial; appeal</label>
+        <label class="choice"><input type="radio" name="q32">D. Complaint; summons; subpoena; warrant</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: “1–2–3–4: Cite, File, File, Arrest (by law).”</div>
+      <div class="explain" data-a="B">Not the summary initiation steps.</div>
+      <div class="explain" data-a="C">Not the rule.</div>
+      <div class="explain" data-a="D">Not the rule.</div>
+    </div>
+
+    <!-- Q33 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">33) Rule 402: Who may use citations?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q33">A. Judges</label>
+        <label class="choice"><input type="radio" name="q33">B. Law enforcement officers</label>
+        <label class="choice"><input type="radio" name="q33">C. Victims</label>
+        <label class="choice"><input type="radio" name="q33">D. Defense attorneys</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: officers may use citations.</div>
+      <div class="explain" data-a="A">Not who issues them.</div>
+      <div class="explain" data-a="C">Victims do not issue citations.</div>
+      <div class="explain" data-a="D">Defense does not issue citations.</div>
+    </div>
+
+    <!-- Q34 -->
+    <div class="card" data-answer="D">
+      <div class="qtitle">34) Which item is NOT required in a citation (Rule 403)?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q34">A. Name and address of the defendant</label>
+        <label class="choice"><input type="radio" name="q34">B. Date and time when the offense is alleged to have been committed</label>
+        <label class="choice"><input type="radio" name="q34">C. Summary of facts sufficient to advise the defendant of the nature of the offense charged</label>
+        <label class="choice"><input type="radio" name="q34">D. The officer’s home address</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="D">Correct: officer’s home address is not required.</div>
+      <div class="explain" data-a="A">Required.</div>
+      <div class="explain" data-a="B">Required.</div>
+      <div class="explain" data-a="C">Required.</div>
+    </div>
+
+    <!-- Q35 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">35) How long does a defendant have to respond to a citation?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q35">A. 3 days</label>
+        <label class="choice"><input type="radio" name="q35">B. 5 days</label>
+        <label class="choice"><input type="radio" name="q35">C. 10 days</label>
+        <label class="choice"><input type="radio" name="q35">D. 20 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: “Ten days to react.”</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q36 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">36) Rule 405: When issuing a citation, an officer must…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q36">A. Read Miranda and fingerprint</label>
+        <label class="choice"><input type="radio" name="q36">B. Exhibit an official sign of authority and give a paper copy containing all information required by Rule 403</label>
+        <label class="choice"><input type="radio" name="q36">C. Call a judge first</label>
+        <label class="choice"><input type="radio" name="q36">D. Leave the scene immediately</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “Show Badge, Hand Paper.”</div>
+      <div class="explain" data-a="A">Not required here.</div>
+      <div class="explain" data-a="C">Not required.</div>
+      <div class="explain" data-a="D">Not required.</div>
+    </div>
+
+    <!-- Q37 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">37) Rule 406: How long to file the citation with the court?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q37">A. 24 hours</label>
+        <label class="choice"><input type="radio" name="q37">B. 5 days</label>
+        <label class="choice"><input type="radio" name="q37">C. 10 days</label>
+        <label class="choice"><input type="radio" name="q37">D. Until next hearing</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “Five days to file or fail.”</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="C">Too long.</div>
+      <div class="explain" data-a="D">Not a valid deadline.</div>
+    </div>
+
+    <!-- Q38 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">38) Rule 407: How may a defendant enter a plea to a citation?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q38">A. Only in person</label>
+        <label class="choice"><input type="radio" name="q38">B. By mail or in person within 10 days</label>
+        <label class="choice"><input type="radio" name="q38">C. By phone</label>
+        <label class="choice"><input type="radio" name="q38">D. By text message</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: mail or in-person within 10 days.</div>
+      <div class="explain" data-a="A">Mail is also allowed.</div>
+      <div class="explain" data-a="C">Not allowed.</div>
+      <div class="explain" data-a="D">Not allowed.</div>
+    </div>
+
+    <!-- Q39 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">39) If a defendant fails to sign a citation, it is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q39">A. Dismissed</label>
+        <label class="choice"><input type="radio" name="q39">B. Recorded as a guilty plea</label>
+        <label class="choice"><input type="radio" name="q39">C. Ignored</label>
+        <label class="choice"><input type="radio" name="q39">D. Triggers a new warrant</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: unsigned citation = recorded guilty plea.</div>
+      <div class="explain" data-a="A">Not dismissed by default.</div>
+      <div class="explain" data-a="C">Not ignored.</div>
+      <div class="explain" data-a="D">No automatic new warrant from lack of signature.</div>
+    </div>
+
+    <!-- Q40 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">40) Rule 411: When does a judge issue a summons?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q40">A. After receiving a filed citation</label>
+        <label class="choice"><input type="radio" name="q40">B. After trial</label>
+        <label class="choice"><input type="radio" name="q40">C. Before the citation is filed</label>
+        <label class="choice"><input type="radio" name="q40">D. Only after an arrest</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: filed → summons (or warrant if ignored).</div>
+      <div class="explain" data-a="B">Too late.</div>
+      <div class="explain" data-a="C">Order is wrong.</div>
+      <div class="explain" data-a="D">Not required.</div>
+    </div>
+
+    <!-- Q41 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">41) If a judge believes a summons will be ignored, they may issue…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q41">A. A fine</label>
+        <label class="choice"><input type="radio" name="q41">B. An arrest warrant</label>
+        <label class="choice"><input type="radio" name="q41">C. A continuance</label>
+        <label class="choice"><input type="radio" name="q41">D. A dismissal</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: issue a warrant if summons will be ignored.</div>
+      <div class="explain" data-a="A">Not the rule.</div>
+      <div class="explain" data-a="C">Not applicable.</div>
+      <div class="explain" data-a="D">Not the rule.</div>
+    </div>
+
+    <!-- Q42 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">42) Rule 412: How long does a defendant have to respond to a summons?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q42">A. 5 days</label>
+        <label class="choice"><input type="radio" name="q42">B. 10 days</label>
+        <label class="choice"><input type="radio" name="q42">C. 14 days</label>
+        <label class="choice"><input type="radio" name="q42">D. 30 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: 10 days (same as citation).</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="C">Incorrect per rule.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q43 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">43) If the defendant fails to sign and return the summons, it is treated as…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q43">A. A guilty plea</label>
+        <label class="choice"><input type="radio" name="q43">B. Void</label>
+        <label class="choice"><input type="radio" name="q43">C. A phone notification</label>
+        <label class="choice"><input type="radio" name="q43">D. A rescheduled hearing</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: unsigned summons = guilty plea.</div>
+      <div class="explain" data-a="B">Not void.</div>
+      <div class="explain" data-a="C">Not how it works.</div>
+      <div class="explain" data-a="D">Not automatic.</div>
+    </div>
+
+    <!-- Q44 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">44) Rule 420: Who can file a summary complaint?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q44">A. Only police</label>
+        <label class="choice"><input type="radio" name="q44">B. Any citizen</label>
+        <label class="choice"><input type="radio" name="q44">C. Only prosecutors</label>
+        <label class="choice"><input type="radio" name="q44">D. Only judges</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “420 – citizen starts it.”</div>
+      <div class="explain" data-a="A">Not limited to police.</div>
+      <div class="explain" data-a="C">Not limited to prosecutors.</div>
+      <div class="explain" data-a="D">Not judges.</div>
+    </div>
+
+    <!-- Q45 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">45) Citizens may file complaints for…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q45">A. Summary violations</label>
+        <label class="choice"><input type="radio" name="q45">B. Felonies</label>
+        <label class="choice"><input type="radio" name="q45">C. Misdemeanors</label>
+        <label class="choice"><input type="radio" name="q45">D. Civil suits</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: Rule 420 is for summary offenses.</div>
+      <div class="explain" data-a="B">Not allowed under Rule 420.</div>
+      <div class="explain" data-a="C">Not allowed under Rule 420.</div>
+      <div class="explain" data-a="D">Not criminal procedure.</div>
+    </div>
+
+    <!-- Q46 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">46) Rule 421: After a private summary complaint is filed, the MDJ/Judge decides…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q46">A. Whether to issue a summons or an arrest warrant</label>
+        <label class="choice"><input type="radio" name="q46">B. The trial date</label>
+        <label class="choice"><input type="radio" name="q46">C. The fine amount</label>
+        <label class="choice"><input type="radio" name="q46">D. The appeal process</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: judge decides summons or warrant.</div>
+      <div class="explain" data-a="B">Not set yet.</div>
+      <div class="explain" data-a="C">Not part of this step.</div>
+      <div class="explain" data-a="D">Not part of this step.</div>
+    </div>
+
+    <!-- Q47 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">47) If the judge believes the summons will not be obeyed, they may issue…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q47">A. Nothing</label>
+        <label class="choice"><input type="radio" name="q47">B. A reduction in fine</label>
+        <label class="choice"><input type="radio" name="q47">C. An arrest warrant</label>
+        <label class="choice"><input type="radio" name="q47">D. A continuance</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: issue an arrest warrant if noncompliance expected.</div>
+      <div class="explain" data-a="A">Not the rule.</div>
+      <div class="explain" data-a="B">Not the rule.</div>
+      <div class="explain" data-a="D">Not the rule.</div>
+    </div>
+  </section>
+
+  <!-- ===================== PART 3 ===================== -->
+  <section id="part3" class="hidden">
+    <div class="card"><div class="part-title">Part 3 • Rules 430–540</div>
+    <div class="footer-note">Summary Warrants, Arrests (with/without warrant), Trial De Novo, Complaint & Summons details, Service, Execution of Arrest Warrant, Rule 519 release, Bail Types & Conditions, Preliminary Arraignment timing.</div></div>
+
+    <!-- Q48 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">48) Rule 430: Bench warrant issued when the defendant…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q48">A. Refuses a plea bargain</label>
+        <label class="choice"><input type="radio" name="q48">B. Fails to respond to a citation or summons</label>
+        <label class="choice"><input type="radio" name="q48">C. If the judge orders detention</label>
+        <label class="choice"><input type="radio" name="q48">D. When bail is set too high</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct trigger: failure to respond.</div>
+      <div class="explain" data-a="A">Not the trigger.</div>
+      <div class="explain" data-a="C">Detention order is different.</div>
+      <div class="explain" data-a="D">Not related.</div>
+    </div>
+
+    <!-- Q49 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">49) Maximum hold time on a summary bench warrant?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q49">A. 24 hours</label>
+        <label class="choice"><input type="radio" name="q49">B. 48 hours</label>
+        <label class="choice"><input type="radio" name="q49">C. 72 hours</label>
+        <label class="choice"><input type="radio" name="q49">D. 7 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: 72-hour hold.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q50 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">50) Rule 431: Collateral determination is based on…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q50">A. The arresting officer</label>
+        <label class="choice"><input type="radio" name="q50">B. Rule 523 and cannot exceed fines and costs</label>
+        <label class="choice"><input type="radio" name="q50">C. Defendant’s income</label>
+        <label class="choice"><input type="radio" name="q50">D. Prosecutor’s request</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct per Rule 431/523.</div>
+      <div class="explain" data-a="A">Not the decision-maker.</div>
+      <div class="explain" data-a="C">Income isn’t the rule basis.</div>
+      <div class="explain" data-a="D">Not controlling.</div>
+    </div>
+
+    <!-- Q51 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">51) If collateral is not posted, detention can’t exceed…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q51">A. 24 hours</label>
+        <label class="choice"><input type="radio" name="q51">B. 48 hours</label>
+        <label class="choice"><input type="radio" name="q51">C. 72 hours</label>
+        <label class="choice"><input type="radio" name="q51">D. 5 business days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: max 72 hours.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q52 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">52) §8902: Summary offenses authorizing warrantless arrest include…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q52">A. §5503 Disorderly Conduct; §5505 Public Drunkenness; §5507 Obstructing Highways; §6308 Liquor/Malt/Brewed Beverages</label>
+        <label class="choice"><input type="radio" name="q52">B. §3502 Burglary</label>
+        <label class="choice"><input type="radio" name="q52">C. §3921 Theft by Unlawful Taking</label>
+        <label class="choice"><input type="radio" name="q52">D. §3121 Rape</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct list for §8902 summary arrests.</div>
+      <div class="explain" data-a="B">Felony; different rule.</div>
+      <div class="explain" data-a="C">Not the summary list (see §3904 retail theft rule)</div>
+      <div class="explain" data-a="D">Felony; different rule.</div>
+    </div>
+
+    <!-- Q53 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">53) Memory trick for §8902 is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q53">A. “9-0-2 = police view”</label>
+        <label class="choice"><input type="radio" name="q53">B. “55 = behavior crimes, 63 = booze crimes”</label>
+        <label class="choice"><input type="radio" name="q53">C. “42 = complaint first”</label>
+        <label class="choice"><input type="radio" name="q53">D. “12 = bench days”</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct mnemonic.</div>
+      <div class="explain" data-a="A">Not our mnemonic.</div>
+      <div class="explain" data-a="C">That’s Rule 420/421 cue.</div>
+      <div class="explain" data-a="D">Not a rule here.</div>
+    </div>
+
+    <!-- Q54 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">54) §3904 authorizes…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q54">A. Arrest only with a warrant</label>
+        <label class="choice"><input type="radio" name="q54">B. Arrest without a warrant for summary theft (retail theft)</label>
+        <label class="choice"><input type="radio" name="q54">C. Detention only</label>
+        <label class="choice"><input type="radio" name="q54">D. Citation only</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: retail theft = no warrant needed.</div>
+      <div class="explain" data-a="A">Not required by §3904.</div>
+      <div class="explain" data-a="C">Not limited to detention.</div>
+      <div class="explain" data-a="D">Not limited to citation.</div>
+    </div>
+
+    <!-- Q55 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">55) Key phrase of §3904 is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q55">A. “Same right of arrest without a warrant for any grade of theft as for felonies”</label>
+        <label class="choice"><input type="radio" name="q55">B. “All thefts require a warrant”</label>
+        <label class="choice"><input type="radio" name="q55">C. “Retail theft requires a court order”</label>
+        <label class="choice"><input type="radio" name="q55">D. “No theft arrests permitted”</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct summary language.</div>
+      <div class="explain" data-a="B">Incorrect.</div>
+      <div class="explain" data-a="C">Incorrect.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q56 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">56) Rule 441: Release after arrest without warrant allowed only if…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q56">A. Anytime the officer chooses</label>
+        <label class="choice"><input type="radio" name="q56">B. No threat of immediate harm and reasonable grounds they will appear</label>
+        <label class="choice"><input type="radio" name="q56">C. Only after arraignment</label>
+        <label class="choice"><input type="radio" name="q56">D. Never</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: both conditions must be met.</div>
+      <div class="explain" data-a="A">Not discretionary without conditions.</div>
+      <div class="explain" data-a="C">Arraignment not required to release.</div>
+      <div class="explain" data-a="D">Release can be allowed.</div>
+    </div>
+
+    <!-- Q57 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">57) A defendant must NOT be released if…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q57">A. They are dangerous or a flight risk</label>
+        <label class="choice"><input type="radio" name="q57">B. They have no ID</label>
+        <label class="choice"><input type="radio" name="q57">C. They request a lawyer</label>
+        <label class="choice"><input type="radio" name="q57">D. They live out of state</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: danger/flight risk = hold.</div>
+      <div class="explain" data-a="B">Not in the rule.</div>
+      <div class="explain" data-a="C">Not a reason to deny release.</div>
+      <div class="explain" data-a="D">Not stated.</div>
+    </div>
+
+    <!-- Q58 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">58) Rule 454: Time to appeal for trial de novo?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q58">A. 10 days</label>
+        <label class="choice"><input type="radio" name="q58">B. 20 days</label>
+        <label class="choice"><input type="radio" name="q58">C. 30 days</label>
+        <label class="choice"><input type="radio" name="q58">D. 60 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: 30 days to appeal for de novo.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q59 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">59) Failing to appear for a trial de novo may result in…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q59">A. Dismissal of the appeal</label>
+        <label class="choice"><input type="radio" name="q59">B. Automatic new trial</label>
+        <label class="choice"><input type="radio" name="q59">C. Fine reduction</label>
+        <label class="choice"><input type="radio" name="q59">D. Case retried automatically</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: FTA can dismiss the appeal.</div>
+      <div class="explain" data-a="B">Not automatic.</div>
+      <div class="explain" data-a="C">Not a remedy.</div>
+      <div class="explain" data-a="D">Not automatic.</div>
+    </div>
+
+    <!-- Q60 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">60) Rule 462: Trial de novo is heard…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q60">A. In Municipal Court</label>
+        <label class="choice"><input type="radio" name="q60">B. By a Common Pleas Court judge without a jury</label>
+        <label class="choice"><input type="radio" name="q60">C. In Supreme Court</label>
+        <label class="choice"><input type="radio" name="q60">D. In Federal District Court</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: Common Pleas, no jury.</div>
+      <div class="explain" data-a="A">Incorrect venue.</div>
+      <div class="explain" data-a="C">Incorrect venue.</div>
+      <div class="explain" data-a="D">Different system.</div>
+    </div>
+
+    <!-- Q61 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">61) If no ADA appears in a summary case at de novo, who may prosecute?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q61">A. Clerk of Court</label>
+        <label class="choice"><input type="radio" name="q61">B. The affiant (police officer)</label>
+        <label class="choice"><input type="radio" name="q61">C. Defense attorney</label>
+        <label class="choice"><input type="radio" name="q61">D. Bail bondsman</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: the officer may prosecute and question witnesses.</div>
+      <div class="explain" data-a="A">Not authorized.</div>
+      <div class="explain" data-a="C">Defense represents defendant.</div>
+      <div class="explain" data-a="D">Not authorized.</div>
+    </div>
+
+    <!-- Q62 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">62) Rule 504: Complaints must include…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q62">A. Name of the affiant; name/address (or description) of defendant; direct accusation that defendant violated Pennsylvania criminal law</label>
+        <label class="choice"><input type="radio" name="q62">B. Only the offense name</label>
+        <label class="choice"><input type="radio" name="q62">C. Only victim statement</label>
+        <label class="choice"><input type="radio" name="q62">D. Only arrest time</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: “Who, Where/ID, What they did.”</div>
+      <div class="explain" data-a="B">Incomplete.</div>
+      <div class="explain" data-a="C">Incomplete.</div>
+      <div class="explain" data-a="D">Incomplete.</div>
+    </div>
+
+    <!-- Q63 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">63) Rule 510: The summons orders the defendant to appear at a specific place/time that is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q63">A. Not less than 10 days from mailing</label>
+        <label class="choice"><input type="radio" name="q63">B. Not less than 20 days from when the summons was mailed</label>
+        <label class="choice"><input type="radio" name="q63">C. Exactly 30 days from mailing</label>
+        <label class="choice"><input type="radio" name="q63">D. Within 7 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: minimum 20 days from mailing.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="C">Not fixed at 30.</div>
+      <div class="explain" data-a="D">Too short.</div>
+    </div>
+
+    <!-- Q64 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">64) The summons gives notice of the following (select the best):</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q64">A. Right to counsel (PD availability); bail will be set at preliminary hearing; case will proceed and bench warrant will issue if FTA; FTA at any subsequent proceeding = waiver of presence</label>
+        <label class="choice"><input type="radio" name="q64">B. Right to refuse fingerprinting</label>
+        <label class="choice"><input type="radio" name="q64">C. Right to remain silent only</label>
+        <label class="choice"><input type="radio" name="q64">D. Right to immediate dismissal</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct list of notices required.</div>
+      <div class="explain" data-a="B">Not stated here.</div>
+      <div class="explain" data-a="C">Not the only notice.</div>
+      <div class="explain" data-a="D">Not part of the summons.</div>
+    </div>
+
+    <!-- Q65 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">65) Attachments to the summons must include…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q65">A. Copy of the criminal complaint; order to submit to fingerprinting for all cases except those instituted by PCC</label>
+        <label class="choice"><input type="radio" name="q65">B. Only fingerprinting instructions</label>
+        <label class="choice"><input type="radio" name="q65">C. Only officer’s report</label>
+        <label class="choice"><input type="radio" name="q65">D. None</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: these attachments are required.</div>
+      <div class="explain" data-a="B">Incomplete.</div>
+      <div class="explain" data-a="C">Not required.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q66 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">66) Rule 511: Service of summons must be by…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q66">A. Verbal service</label>
+        <label class="choice"><input type="radio" name="q66">B. First-class and certified mail with return receipt</label>
+        <label class="choice"><input type="radio" name="q66">C. Officer’s personal visit</label>
+        <label class="choice"><input type="radio" name="q66">D. Email</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct service method.</div>
+      <div class="explain" data-a="A">Not valid.</div>
+      <div class="explain" data-a="C">Not required.</div>
+      <div class="explain" data-a="D">Not valid.</div>
+    </div>
+
+    <!-- Q67 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">67) Proof of service is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q67">A. Only a signed receipt</label>
+        <label class="choice"><input type="radio" name="q67">B. The signed receipt; the unsigned return still proves service</label>
+        <label class="choice"><input type="radio" name="q67">C. Verbal confirmation</label>
+        <label class="choice"><input type="radio" name="q67">D. A police report</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: signed or unsigned return counts.</div>
+      <div class="explain" data-a="A">Too narrow.</div>
+      <div class="explain" data-a="C">Not valid proof.</div>
+      <div class="explain" data-a="D">Not the proof required.</div>
+    </div>
+
+    <!-- Q68 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">68) Rule 515: An arrest warrant may be executed/served by…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q68">A. Only sheriffs</label>
+        <label class="choice"><input type="radio" name="q68">B. A police officer (all ranks included in Philadelphia)</label>
+        <label class="choice"><input type="radio" name="q68">C. Private security</label>
+        <label class="choice"><input type="radio" name="q68">D. Bail bondsman</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: police officers execute warrants.</div>
+      <div class="explain" data-a="A">Not limited to sheriffs.</div>
+      <div class="explain" data-a="C">Not authorized.</div>
+      <div class="explain" data-a="D">Not authorized.</div>
+    </div>
+
+    <!-- Q69 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">69) Where may an arrest warrant be executed?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q69">A. Only within the issuing county</label>
+        <label class="choice"><input type="radio" name="q69">B. Anywhere in Pennsylvania</label>
+        <label class="choice"><input type="radio" name="q69">C. Only within the city</label>
+        <label class="choice"><input type="radio" name="q69">D. Only at the defendant’s residence</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: statewide execution.</div>
+      <div class="explain" data-a="A">Too limited.</div>
+      <div class="explain" data-a="C">Too limited.</div>
+      <div class="explain" data-a="D">Too limited.</div>
+    </div>
+
+    <!-- Q70 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">70) Rule 519: Release from custody can occur only if…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q70">A. All three conditions are met (most serious ≤ M2; will appear; not a danger)</label>
+        <label class="choice"><input type="radio" name="q70">B. Any offense if officer chooses</label>
+        <label class="choice"><input type="radio" name="q70">C. Felony only</label>
+        <label class="choice"><input type="radio" name="q70">D. Civil violation</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: all three conditions required.</div>
+      <div class="explain" data-a="B">Discretion is limited by rule.</div>
+      <div class="explain" data-a="C">Not limited to felonies.</div>
+      <div class="explain" data-a="D">Not applicable.</div>
+    </div>
+
+    <!-- Q71 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">71) Does Philadelphia utilize Rule 519 release?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q71">A. Yes, always</label>
+        <label class="choice"><input type="radio" name="q71">B. No — all warrantless patrol arrests are processed in custody until preliminary arraignment</label>
+        <label class="choice"><input type="radio" name="q71">C. Only on weekends</label>
+        <label class="choice"><input type="radio" name="q71">D. Only for juveniles</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “No warrant = no walkout” in Philly.</div>
+      <div class="explain" data-a="A">Incorrect.</div>
+      <div class="explain" data-a="C">Not a weekend rule.</div>
+      <div class="explain" data-a="D">Not stated.</div>
+    </div>
+
+    <!-- Q72 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">72) Rule 524: Type of bail is based on…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q72">A. Judge’s mood</label>
+        <label class="choice"><input type="radio" name="q72">B. What is reasonably necessary to ensure appearance and compliance</label>
+        <label class="choice"><input type="radio" name="q72">C. Defendant’s job</label>
+        <label class="choice"><input type="radio" name="q72">D. Crime type only</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: ensure appearance and compliance.</div>
+      <div class="explain" data-a="A">Not a factor.</div>
+      <div class="explain" data-a="C">Not the basis.</div>
+      <div class="explain" data-a="D">Too narrow.</div>
+    </div>
+
+    <!-- Q73 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">73) Two bail types listed in Rule 524 are…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q73">A. Release on Nominal Bail; Release on a Monetary Condition</label>
+        <label class="choice"><input type="radio" name="q73">B. Cash Only; Property Bond</label>
+        <label class="choice"><input type="radio" name="q73">C. Surety Only; Detention Bail</label>
+        <label class="choice"><input type="radio" name="q73">D. Collateral Bail; Signature Bail</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: nominal = tiny $; monetary = money involved.</div>
+      <div class="explain" data-a="B">Not from this rule text.</div>
+      <div class="explain" data-a="C">Not from this rule text.</div>
+      <div class="explain" data-a="D">Not from this rule text.</div>
+    </div>
+
+    <!-- Q74 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">74) Rule 526: How many bail conditions must a defendant follow?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q74">A. 3</label>
+        <label class="choice"><input type="radio" name="q74">B. 4</label>
+        <label class="choice"><input type="radio" name="q74">C. 5</label>
+        <label class="choice"><input type="radio" name="q74">D. 6</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: five bail conditions.</div>
+      <div class="explain" data-a="A">Incorrect count.</div>
+      <div class="explain" data-a="B">Incorrect count.</div>
+      <div class="explain" data-a="D">Incorrect count.</div>
+    </div>
+
+    <!-- Q75 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">75) Which of the following is NOT a bail condition?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q75">A. Appear at all times required</label>
+        <label class="choice"><input type="radio" name="q75">B. Obey all further orders of the bail authority</label>
+        <label class="choice"><input type="radio" name="q75">C. Change address without written notice</label>
+        <label class="choice"><input type="radio" name="q75">D. Refrain from criminal activity</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: must notify of address change within 48 hours.</div>
+      <div class="explain" data-a="A">This is a condition.</div>
+      <div class="explain" data-a="B">This is a condition.</div>
+      <div class="explain" data-a="D">This is a condition.</div>
+    </div>
+
+    <!-- Q76 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">76) Rule 540: Who sets the preliminary hearing date?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q76">A. Arresting officer</label>
+        <label class="choice"><input type="radio" name="q76">B. The issuing authority</label>
+        <label class="choice"><input type="radio" name="q76">C. Clerk of court</label>
+        <label class="choice"><input type="radio" name="q76">D. Defendant</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: issuing authority sets it.</div>
+      <div class="explain" data-a="A">Not their role.</div>
+      <div class="explain" data-a="C">Not their role.</div>
+      <div class="explain" data-a="D">Not their role.</div>
+    </div>
+
+    <!-- Q77 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">77) Preliminary hearing must occur no later than… (in custody)</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q77">A. 7 days</label>
+        <label class="choice"><input type="radio" name="q77">B. 10 days</label>
+        <label class="choice"><input type="radio" name="q77">C. 14 days</label>
+        <label class="choice"><input type="radio" name="q77">D. 21 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: 14 if locked.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="D">That applies to not in custody.</div>
+    </div>
+
+    <!-- Q78 -->
+    <div class="card" data-answer="D">
+      <div class="qtitle">78) Preliminary hearing must occur no later than… (not in custody)</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q78">A. 7 days</label>
+        <label class="choice"><input type="radio" name="q78">B. 10 days</label>
+        <label class="choice"><input type="radio" name="q78">C. 14 days</label>
+        <label class="choice"><input type="radio" name="q78">D. 21 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="D">Correct: 21 if walking free.</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Too short.</div>
+      <div class="explain" data-a="C">Too short.</div>
+    </div>
+  </section>
+
+  <!-- ===================== PART 4 ===================== -->
+  <section id="part4" class="hidden">
+    <div class="card"><div class="part-title">Part 4 • Rules 600–1003</div>
+    <div class="footer-note">Speedy Trial timelines (custody vs not), Jury challenges & counts, Municipal Court procedures.</div></div>
+
+    <!-- Q79 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">79) Rule 600 is known as the…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q79">A. Delay Rule</label>
+        <label class="choice"><input type="radio" name="q79">B. Speedy Trial Rule</label>
+        <label class="choice"><input type="radio" name="q79">C. Plea Rule</label>
+        <label class="choice"><input type="radio" name="q79">D. Continuance Rule</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: Speedy Trial Rule.</div>
+      <div class="explain" data-a="A">Opposite of intent.</div>
+      <div class="explain" data-a="C">Not about pleas.</div>
+      <div class="explain" data-a="D">Not about indefinite continuances.</div>
+    </div>
+
+    <!-- Q80 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">80) Court case — defendant NOT in custody must be tried within…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q80">A. 180 days</label>
+        <label class="choice"><input type="radio" name="q80">B. 270 days</label>
+        <label class="choice"><input type="radio" name="q80">C. 365 days</label>
+        <label class="choice"><input type="radio" name="q80">D. 540 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: 365 days from complaint filing.</div>
+      <div class="explain" data-a="A">Custody timing differs.</div>
+      <div class="explain" data-a="B">Incorrect.</div>
+      <div class="explain" data-a="D">Too long.</div>
+    </div>
+
+    <!-- Q81 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">81) Case transferred from juvenile court — trial must begin within…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q81">A. 180 days</label>
+        <label class="choice"><input type="radio" name="q81">B. 365 days</label>
+        <label class="choice"><input type="radio" name="q81">C. 120 days</label>
+        <label class="choice"><input type="radio" name="q81">D. 90 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: standard 365-day limit applies.</div>
+      <div class="explain" data-a="A">Not for transfers (unless custody).</div>
+      <div class="explain" data-a="C">Not for transfers.</div>
+      <div class="explain" data-a="D">Not for transfers.</div>
+    </div>
+
+    <!-- Q82 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">82) Terminated ARD case — trial must begin within…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q82">A. 365 days of ARD termination</label>
+        <label class="choice"><input type="radio" name="q82">B. Immediately</label>
+        <label class="choice"><input type="radio" name="q82">C. 120 days</label>
+        <label class="choice"><input type="radio" name="q82">D. After appeal</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct timing for ARD termination.</div>
+      <div class="explain" data-a="B">Not immediate.</div>
+      <div class="explain" data-a="C">Different timing applies.</div>
+      <div class="explain" data-a="D">Not applicable.</div>
+    </div>
+
+    <!-- Q83 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">83) Defendant in custody on a bailable offense — trial must begin within…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q83">A. 90 days</label>
+        <label class="choice"><input type="radio" name="q83">B. 120 days</label>
+        <label class="choice"><input type="radio" name="q83">C. 180 days</label>
+        <label class="choice"><input type="radio" name="q83">D. 365 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: ~6 months (180 days).</div>
+      <div class="explain" data-a="A">Too short.</div>
+      <div class="explain" data-a="B">Applies to re-trials/remands.</div>
+      <div class="explain" data-a="D">Not custody timing.</div>
+    </div>
+
+    <!-- Q84 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">84) New trial ordered — trial must begin within…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q84">A. 180 days</label>
+        <label class="choice"><input type="radio" name="q84">B. 120 days</label>
+        <label class="choice"><input type="radio" name="q84">C. 365 days</label>
+        <label class="choice"><input type="radio" name="q84">D. 60 days</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: 120 days for do-overs.</div>
+      <div class="explain" data-a="A">That’s original timeline.</div>
+      <div class="explain" data-a="C">Too long.</div>
+      <div class="explain" data-a="D">Too short.</div>
+    </div>
+
+    <!-- Q85 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">85) Mnemonic for ARD is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q85">A. Another Random Day</label>
+        <label class="choice"><input type="radio" name="q85">B. A Real Do-over</label>
+        <label class="choice"><input type="radio" name="q85">C. All Rules Dismissed</label>
+        <label class="choice"><input type="radio" name="q85">D. Appeal Right Denied</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: “A Real Do-over.”</div>
+      <div class="explain" data-a="A">Not our mnemonic.</div>
+      <div class="explain" data-a="C">Not the meaning.</div>
+      <div class="explain" data-a="D">Not the meaning.</div>
+    </div>
+
+    <!-- Q86 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">86) Rule 631: Challenge for cause may be made…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q86">A. Only before jury selection</label>
+        <label class="choice"><input type="radio" name="q86">B. As soon as the cause is determined</label>
+        <label class="choice"><input type="radio" name="q86">C. After verdict</label>
+        <label class="choice"><input type="radio" name="q86">D. During sentencing</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: and the number is unlimited.</div>
+      <div class="explain" data-a="A">Too restrictive.</div>
+      <div class="explain" data-a="C">Too late.</div>
+      <div class="explain" data-a="D">Too late.</div>
+    </div>
+
+    <!-- Q87 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">87) Are challenges for cause limited?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q87">A. Yes — only 3</label>
+        <label class="choice"><input type="radio" name="q87">B. No — unlimited</label>
+        <label class="choice"><input type="radio" name="q87">C. Only 1 per juror</label>
+        <label class="choice"><input type="radio" name="q87">D. 5 total</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: unlimited cause challenges.</div>
+      <div class="explain" data-a="A">Incorrect.</div>
+      <div class="explain" data-a="C">Incorrect.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q88 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">88) Who can refuse a challenge for cause?</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q88">A. Jury foreperson</label>
+        <label class="choice"><input type="radio" name="q88">B. The judge</label>
+        <label class="choice"><input type="radio" name="q88">C. The defendant</label>
+        <label class="choice"><input type="radio" name="q88">D. The clerk</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: judge is the gatekeeper.</div>
+      <div class="explain" data-a="A">Incorrect.</div>
+      <div class="explain" data-a="C">Incorrect.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q89 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">89) Peremptory challenges are…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q89">A. Unlimited and require a reason</label>
+        <label class="choice"><input type="radio" name="q89">B. Limited and require no reason</label>
+        <label class="choice"><input type="radio" name="q89">C. Unlimited and require no reason</label>
+        <label class="choice"><input type="radio" name="q89">D. Granted by the jury</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: limited in number; no reason needed.</div>
+      <div class="explain" data-a="A">Incorrect.</div>
+      <div class="explain" data-a="C">Incorrect.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q90 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">90) Rule 634: Peremptory challenges in a misdemeanor trial (one defendant) =</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q90">A. 3</label>
+        <label class="choice"><input type="radio" name="q90">B. 5</label>
+        <label class="choice"><input type="radio" name="q90">C. 7</label>
+        <label class="choice"><input type="radio" name="q90">D. 20</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: five peremptories.</div>
+      <div class="explain" data-a="A">Too few.</div>
+      <div class="explain" data-a="C">Wrong tier.</div>
+      <div class="explain" data-a="D">That’s capital.</div>
+    </div>
+
+    <!-- Q91 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">91) Peremptory challenges in a non-capital felony trial (one defendant) =</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q91">A. 5</label>
+        <label class="choice"><input type="radio" name="q91">B. 7</label>
+        <label class="choice"><input type="radio" name="q91">C. 10</label>
+        <label class="choice"><input type="radio" name="q91">D. 20</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: seven peremptories.</div>
+      <div class="explain" data-a="A">That’s misdemeanor count.</div>
+      <div class="explain" data-a="C">Not the number.</div>
+      <div class="explain" data-a="D">Capital count.</div>
+    </div>
+
+    <!-- Q92 -->
+    <div class="card" data-answer="C">
+      <div class="qtitle">92) Peremptory challenges in a capital felony trial (one defendant) =</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q92">A. 10</label>
+        <label class="choice"><input type="radio" name="q92">B. 15</label>
+        <label class="choice"><input type="radio" name="q92">C. 20</label>
+        <label class="choice"><input type="radio" name="q92">D. 25</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="C">Correct: twenty peremptories.</div>
+      <div class="explain" data-a="A">Too few.</div>
+      <div class="explain" data-a="B">Too few.</div>
+      <div class="explain" data-a="D">Too many.</div>
+    </div>
+
+    <!-- Q93 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">93) Mnemonic for Rule 634 peremptory counts is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q93">A. 3-6-9</label>
+        <label class="choice"><input type="radio" name="q93">B. 5-7-20 → small crime, mid crime, death time</label>
+        <label class="choice"><input type="radio" name="q93">C. 10-20-30</label>
+        <label class="choice"><input type="radio" name="q93">D. 4-8-12</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct mnemonic.</div>
+      <div class="explain" data-a="A">Not used here.</div>
+      <div class="explain" data-a="C">Not used here.</div>
+      <div class="explain" data-a="D">Not used here.</div>
+    </div>
+
+    <!-- Q94 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">94) Rule 1003: Non-summary municipal court cases may be instituted by…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q94">A. Filing civil complaints</label>
+        <label class="choice"><input type="radio" name="q94">B. Arrest without a warrant when a felony or misdemeanor is committed in the presence of the officer</label>
+        <label class="choice"><input type="radio" name="q94">C. Citizen petition</label>
+        <label class="choice"><input type="radio" name="q94">D. Jury indictment</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: presence-based arrest allowed.</div>
+      <div class="explain" data-a="A">Civil process, not this rule.</div>
+      <div class="explain" data-a="C">Not this rule.</div>
+      <div class="explain" data-a="D">Grand jury indictment is different.</div>
+    </div>
+
+    <!-- Q95 -->
+    <div class="card" data-answer="B">
+      <div class="qtitle">95) For a felony not in the officer’s presence, arrest without a warrant is allowed…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q95">A. Only with judge approval</label>
+        <label class="choice"><input type="radio" name="q95">B. Upon probable cause</label>
+        <label class="choice"><input type="radio" name="q95">C. Only if the victim requests</label>
+        <label class="choice"><input type="radio" name="q95">D. Never</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="B">Correct: felony + PC = warrantless arrest OK.</div>
+      <div class="explain" data-a="A">Not required.</div>
+      <div class="explain" data-a="C">Victim request isn’t the standard.</div>
+      <div class="explain" data-a="D">Incorrect.</div>
+    </div>
+
+    <!-- Q96 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">96) For a misdemeanor not in the officer’s presence, arrest without a warrant is allowed…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q96">A. Only if authorized by law</label>
+        <label class="choice"><input type="radio" name="q96">B. Always</label>
+        <label class="choice"><input type="radio" name="q96">C. Never</label>
+        <label class="choice"><input type="radio" name="q96">D. Only with a judge’s verbal order</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: requires statutory authorization.</div>
+      <div class="explain" data-a="B">Too broad.</div>
+      <div class="explain" data-a="C">Not correct.</div>
+      <div class="explain" data-a="D">Verbal order isn’t the standard.</div>
+    </div>
+
+    <!-- Q97 -->
+    <div class="card" data-answer="A">
+      <div class="qtitle">97) Mnemonic for Rule 1003 is…</div>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q97">A. “See it, cause it, law allows it”</label>
+        <label class="choice"><input type="radio" name="q97">B. “File it, send it, sign it”</label>
+        <label class="choice"><input type="radio" name="q97">C. “Wait, write, warn”</label>
+        <label class="choice"><input type="radio" name="q97">D. “Summon, search, seal”</label>
+      </div>
+      <div class="result"></div>
+      <div class="explain" data-a="A">Correct: matches the three examples in Rule 1003.</div>
+      <div class="explain" data-a="B">Not our mnemonic.</div>
+      <div class="explain" data-a="C">Not our mnemonic.</div>
+      <div class="explain" data-a="D">Not our mnemonic.</div>
+    </div>
+  </section>
+
+  <div class="hr"></div>
+  <div class="card">
+    <div class="controls">
+      <button class="reveal" id="revealAll">Reveal correct answers</button>
+      <button class="clear" id="clearAll">Clear all selections</button>
+    </div>
+    <div class="footer-note">Tip: Use the buttons at the top to switch parts. Use “Reveal” to check all answers, or “Clear” to reset.</div>
+  </div>
+</main>
+
+<script>
+// Switch parts
+document.querySelectorAll('.parts button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.parts button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.getAttribute('data-target');
+    document.querySelectorAll('main section').forEach(sec=>sec.classList.add('hidden'));
+    document.getElementById(target).classList.remove('hidden');
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+});
+
+// Per-question logic
+function setupCard(card){
+  const answer = card.getAttribute('data-answer'); // letter A-D
+  const result = card.querySelector('.result');
+  const explains = card.querySelectorAll('.explain');
+  const labels = card.querySelectorAll('.choice');
+  labels.forEach((lab)=>{
+    lab.addEventListener('click', ()=>{
+      // unselect all siblings
+      labels.forEach(l=>{ l.classList.remove('correct','wrong'); const input=l.querySelector('input'); if(input) input.checked=false; });
+      const input = lab.querySelector('input'); if(input) input.checked = true;
+      // First character of label text is the letter (A/B/C/D)
+      const picked = lab.textContent.trim().slice(0,1);
+      explains.forEach(ex=>ex.style.display='none');
+      if (picked === answer){
+        lab.classList.add('correct');
+        result.className = 'result ok';
+        result.textContent = '✅ Correct!';
+        result.style.display = 'block';
+        const ex = card.querySelector('.explain[data-a="'+answer+'"]');
+        if (ex) ex.style.display='block';
+      } else {
+        lab.classList.add('wrong');
+        result.className = 'result bad';
+        result.textContent = '❌ Not quite. See explanation below.';
+        result.style.display = 'block';
+        const ex = card.querySelector('.explain[data-a="'+picked+'"]');
+        if (ex) ex.style.display='block';
+      }
+    });
+  });
+}
+document.querySelectorAll('.card[data-answer]').forEach(setupCard);
+
+// Global reveal & clear
+document.getElementById('revealAll').addEventListener('click', ()=>{
+  document.querySelectorAll('.card[data-answer]').forEach(card=>{
+    const answer = card.getAttribute('data-answer');
+    const labels = card.querySelectorAll('.choice');
+    const result = card.querySelector('.result');
+    const explains = card.querySelectorAll('.explain');
+    labels.forEach(l=>l.classList.remove('correct','wrong'));
+    explains.forEach(ex=>ex.style.display='none');
+    const correct = Array.from(labels).find(l=>l.textContent.trim().startsWith(answer));
+    if (correct){
+      correct.classList.add('correct');
+      const input = correct.querySelector('input'); if (input) input.checked=true;
+      result.className='result ok';
+      result.textContent='✅ Correct!';
+      result.style.display='block';
+      const ex = card.querySelector('.explain[data-a="'+answer+'"]');
+      if (ex) ex.style.display='block';
+    }
+  });
+});
+document.getElementById('clearAll').addEventListener('click', ()=>{
+  document.querySelectorAll('.card[data-answer]').forEach(card=>{
+    const labels = card.querySelectorAll('.choice');
+    const result = card.querySelector('.result');
+    const explains = card.querySelectorAll('.explain');
+    labels.forEach(l=>{ l.classList.remove('correct','wrong'); const input=l.querySelector('input'); if (input) input.checked=false; });
+    result.textContent=''; result.style.display='none';
+    explains.forEach(ex=>ex.style.display='none');
+  });
+});
+</script>
+</body>
+</html>
